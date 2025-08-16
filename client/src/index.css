@@ -1,0 +1,129 @@
+/* Form & Inputs */
+.form-container {
+  display: grid;
+  gap: 12px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+.input-field {
+  border: 1px solid #ccc;
+  padding: 8px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: black;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-secondary {
+  padding: 6px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: white;
+}
+
+.btn-danger {
+  padding: 6px 12px;
+  border: 1px solid #e53e3e;
+  background-color: #f56565;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background-color: #333;
+}
+
+.btn-secondary:hover {
+  background-color: #f1f1f1;
+}
+
+.btn-danger:hover {
+  background-color: #e53e3e;
+}
+
+/* Error Text */
+.error-text {
+  font-size: 12px;
+  color: red;
+}
+
+/* Task List */
+.task-row {
+  border-bottom: 1px solid #ddd;
+  padding: 12px;
+}
+
+.task-display {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.task-title {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.task-desc {
+  font-size: 14px;
+  color: #555;
+}
+
+.task-meta {
+  font-size: 12px;
+  color: #888;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* Actions */
+.task-actions {
+  display: flex;
+  gap: 8px;
+}
+
+/* Empty Text */
+.empty-text {
+  padding: 24px;
+  text-align: center;
+  color: #777;
+}
+
+/* Pagination */
+.pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+}
+
+.pagination-info {
+  font-size: 14px;
+  color: #555;
+}
+
+.pagination-controls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.pagination-page {
+  font-size: 14px;
+}
