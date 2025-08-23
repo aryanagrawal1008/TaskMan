@@ -54,7 +54,7 @@ export default function Register() {
         />
         <input
           className="register-input"
-          placeholder="Password"
+          placeholder="Password ( at least 8 characters )"
           type="password"
           value={form.password}
           onChange={(e) => setForm({ ...form, password: e.target.value })}
